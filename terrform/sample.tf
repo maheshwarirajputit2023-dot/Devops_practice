@@ -15,6 +15,7 @@ resource "aws_instance" "myec2" {
   instance_type = var.type
   key_name = var.key_name
   vpc_security_group_ids = var.vpc_security_group_ids
+  subnet_id              = var.subnet
   tags = var.tags
 }
 
@@ -44,6 +45,13 @@ variable "vpc_security_group_ids"{
   type = list(string)
   description = "List of security group IDs to associate with the instance"
   default = ["sg-0e185e259bbfa932e"]
+  
+}
+
+variable "subnet" {
+  type        = string
+  description = "Subnet ID where EC2 will be created"
+  default     = "subnet-0ea61c695948a4f2e"
 }
 variable "tags"{
   type        = map(string)
