@@ -31,10 +31,11 @@ resource "aws_instance" "myec2-3" {
 
 data "aws_ami" "myami" {
     most_recent = true
-    owners = ["self"]
+    owners = ["099720109477"]
+
     filter {
         name = "name"
-        values = ["Ubuntu*"]
+        values = ["ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-*"]
     }
 }
 
