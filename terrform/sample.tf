@@ -6,7 +6,7 @@ resource "aws_instance" "myec2" {
   vpc_security_group_ids = var.vpc_security_group_ids
   subnet_id              = var.subnet
   tags = var.tags
-  availability_zone = local.availability_zones
+  availability_zone = local.availability_zones[0]
 }
 
 
