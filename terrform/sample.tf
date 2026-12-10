@@ -3,10 +3,10 @@ resource "aws_instance" "myec2" {
   ami = var.ami
   instance_type = var.type
   key_name = var.key_name
-  vpc_security_group_ids = aws_security_group.mysg2.id
+  vpc_security_group_ids = [aws_security_group.mysg2.id]
   subnet_id              = var.subnet
   tags = var.tags
-  availability_zone = local.availability_zones[0]
+  availability_zone = local.availability_zones
   depends_on = [ aws_security_group.mysg2 ]
 }
 
