@@ -10,7 +10,7 @@ resource "aws_instance" "myec2" {
 }
 
 
-resource "aws_instance" "myec2_2" {
+resource "aws_instance" "myec2-2" {
   ami = var.ami2
   instance_type = var.type
   key_name = var.key_name
@@ -19,7 +19,7 @@ resource "aws_instance" "myec2_2" {
   tags = var.tags
 }
 
-resource "aws_instance" "myec2_2" {
+resource "aws_instance" "myec2-3" {
   ami = data.aws_ami.myami.id
   instance_type = var.type
   key_name = var.key_name
