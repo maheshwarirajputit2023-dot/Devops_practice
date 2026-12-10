@@ -23,7 +23,7 @@ resource "aws_instance" "myec2-3" {
   ami = data.aws_ami.myami.id
   instance_type = var.type
   key_name = var.key_name
-  vpc_security_group_ids = data.aws_security_group.mysecuritygroup.id
+  vpc_security_group_ids = [data.aws_security_group.mysecuritygroup.id]
   subnet_id              = var.subnet
   tags = var.tags
 }
