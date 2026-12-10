@@ -14,7 +14,7 @@ resource "aws_instance" "myec2" {
 
 
 resource "aws_security_group" "mysg2" {
-    vpc_id = "vpc-04ebb31c30751a14"
+    vpc_id = "vpc-04ebb31c30751a14c"
     name = "my_security_group"
     description = "my_security_group"
 
