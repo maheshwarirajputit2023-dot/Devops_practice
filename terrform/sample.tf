@@ -41,7 +41,7 @@ data "aws_ami" "myami" {
 
 data "aws_security_group" "mysecuritygroup" {
     filter {
-        name = "group_name"
+        name = "group-name"
         values = ["mySG"]
     }
 }
