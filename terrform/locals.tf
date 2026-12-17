@@ -1,3 +1,3 @@
 locals {
- availability_zones = "ap-south-1a"
+  availability_zones = "ap-south-1a"
 }

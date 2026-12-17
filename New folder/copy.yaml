@@ -1,0 +1,17 @@
+- name: host webpages
+  hosts: all
+  tasks:
+    - name: copy webpages to apache2
+      copy:
+        src: index.html
+        dest: /var/www/html/index.html
+    - name: add line in index.html
+      lineinfile:
+        path: /var/www/html/index.html
+        line: "<h1> Hello this is a new "
+    - name: start apache2 service
+      systemd: 
+        name: apache2
+        state: restart
+        enabled: yes
+      when: Ansible 

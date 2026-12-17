@@ -1,0 +1,25 @@
+
+- name: playbook for installations
+  hosts: all
+  tasks:
+    - name: install httpd
+      yum:
+        name: httpd
+        state: present
+      when: Ansible_os_family == "RedHat"
+    - name: install apache2
+      package:
+        name: apache2
+        state: present
+      when: Ansible_os_family == "Debian"  
+      
+    - name: install wget
+      package:
+        name: wget
+        state: latest
+
+    - name: start apache2 service
+      systemd:
+       
+
+    
