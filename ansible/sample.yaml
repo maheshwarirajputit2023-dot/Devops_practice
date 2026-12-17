@@ -2,19 +2,17 @@
   hosts: all
   vars:
     animal: "Tiger"
-  vars_files:
-    - var.txt
   tasks:
     - name: Print a message
       debug:
         msg: "Hello, Ansible!"
-    - name: print animal1 name
+    - name: print animal name
       debug:
         msg: "{{ animal }}"
-    - name: print animal2 name
+    - name: print animal name
       debug: 
         msg: "{{ animal }}"
-    - name: print animal3 name
+    - name: print animal name
       debug: 
         msg: "{{ animal }}"
       vars:
