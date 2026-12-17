@@ -1,7 +1,13 @@
 - name: my 1st playbook
   hosts: all
-  vars:
-    animal: "Tiger"
+  # vars:
+  #   animal: "Tiger"
+  # vars_files:
+  #   - var.txt
+  vars_prompt:
+    - name: animal
+      prompt: "Please enter your animal name"
+      private: no
   tasks:
     - name: Print a message
       debug:
